@@ -1,0 +1,6 @@
+13:24:32.192571 IP 198.51.100.23.52444 > 192.0.2.44.domain: 35084+ A? facebook-connect.net. (21)
+13:24:36.098564 IP 192.0.2.44 > 198.51.100.23: ICMP 192.0.2.44 udp port 53 unreachable length 254
+13:26:32.192571 IP 198.51.100.23.52444 > 192.0.2.44.domain: 35084+ A? facebook-connect.net. (21)
+13:27:15.934126 IP 192.0.2.44 > 198.51.100.23: ICMP 192.0.2.44 udp port 53 unreachable length 320
+13:28:32.192571 IP 198.51.100.23.52444 > 192.0.2.44.domain: 35084+ A? facebook-connect.net. (21)
+13:28:50.022967 IP 192.0.2.44 > 198.51.100.23: ICMP 192.0.2.44 udp port 53 unreachable length 150
