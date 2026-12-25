@@ -1,8 +1,8 @@
 <div align="center">
 
-# Wireshark: DNS Outage Investigation
+# Website Won't Load: DNS Fault
 
-**Reading a packet capture to explain why customers saw "destination port unreachable", completed as part of the Google Cybersecurity Professional Certificate**
+**Reading a Wireshark packet capture to work out why customers saw "destination port unreachable" and could not open a website, completed as part of the Google Cybersecurity Professional Certificate**
 
 ![Wireshark](https://img.shields.io/badge/Wireshark-Packet_Capture-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 ![Protocol](https://img.shields.io/badge/Protocol-DNS_UDP_53-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
@@ -56,6 +56,12 @@ UDP carried the DNS query and ICMP carried the error back. Because port 53 is th
 ## Conclusion and Next Steps
 
 The DNS server is most likely not responding, either down after a successful denial of service attack or misconfigured. The next step is to determine whether the server itself is offline or whether traffic to port 53 is being blocked by the firewall.
+
+---
+
+## How This Relates to IT Support
+
+"The website won't load" is an everyday ticket. The method is the one a service desk needs: start from the user's error, test one step at a time, narrow it to a single service, then hand over with the evidence and a clear next check.
 
 ---
 
